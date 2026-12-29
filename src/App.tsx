@@ -47,6 +47,7 @@ import {
 import type {
   Language,
   MedicalAbbreviation,
+  MedicalBaselineExplanation,
   MedicalReferenceRange,
   MedicalReport,
   MedicalSource,
@@ -90,6 +91,7 @@ export default function App() {
   const [abbreviations, setAbbreviations] = useState<MedicalAbbreviation[]>([]);
   const [referenceRanges, setReferenceRanges] = useState<MedicalReferenceRange[]>([]);
   const [sources, setSources] = useState<MedicalSource[]>([]);
+  const [baselineExplanations, setBaselineExplanations] = useState<MedicalBaselineExplanation[]>([]);
   const [dataLoading, setDataLoading] = useState(true);
   const [loadError, setLoadError] = useState('');
 
@@ -128,6 +130,7 @@ export default function App() {
             abbreviations?: MedicalAbbreviation[];
             referenceRanges?: MedicalReferenceRange[];
             sources?: MedicalSource[];
+            baselineExplanations?: MedicalBaselineExplanation[];
           }>('/api/knowledge'),
           safeFetchJson<{ reports?: MedicalReport[] }>('/api/sample-reports'),
         ]);
@@ -135,6 +138,7 @@ export default function App() {
         setAbbreviations(kData.abbreviations ?? []);
         setReferenceRanges(kData.referenceRanges ?? []);
         setSources(kData.sources ?? []);
+        setBaselineExplanations(kData.baselineExplanations ?? []);
         setSampleReports(rData.reports ?? []);
       } catch (err) {
         if (!cancelled) {
@@ -815,6 +819,7 @@ export default function App() {
             <ReportDetailView
               report={activeReport}
               language={language}
+              baselineExplanations={baselineExplanations}
               onLanguageChange={setLanguage}
               onBack={() => navigate('reports')}
               onDeleteReport={handleDeleteReport}

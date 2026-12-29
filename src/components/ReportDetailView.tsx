@@ -19,11 +19,18 @@ import {
 import { safeFetchJson } from '../lib/api.ts';
 import { LANGUAGE_LABELS, UI_COPY } from '../lib/i18n.ts';
 import { downloadReportPdf } from '../lib/pdfExport.ts';
-import type { Language, MedicalReport, ReportExplanation, TestResultItem } from '../types.ts';
+import type {
+  Language,
+  MedicalBaselineExplanation,
+  MedicalReport,
+  ReportExplanation,
+  TestResultItem,
+} from '../types.ts';
 
 interface ReportDetailViewProps {
   report: MedicalReport;
   language: Language;
+  baselineExplanations: MedicalBaselineExplanation[];
   onLanguageChange: (lang: Language) => void;
   onBack: () => void;
   onDeleteReport: (id: string) => void;
@@ -70,6 +77,7 @@ function RangeBar({ item }: { item: TestResultItem }) {
 export function ReportDetailView({
   report,
   language,
+  baselineExplanations,
   onLanguageChange,
   onBack,
   onDeleteReport,
@@ -81,6 +89,7 @@ export function ReportDetailView({
   const copy = UI_COPY[language];
   const [expandedRowId, setExpandedRowId] = useState<string | null>(null);
   const [generating, setGenerating] = useState(false);
+  const [downloadingPdf, setDownloadingPdf] = useState(false);
   const [error, setError] = useState('');
   const [confirmDelete, setConfirmDelete] = useState(false);
   const [speaking, setSpeaking] = useState(false);
@@ -217,11 +226,35 @@ export function ReportDetailView({
 
           <button
             type="button"
-            onClick={() => downloadReportPdf(report, activeExplanation, language)}
-            className="px-3.5 py-2 text-sm font-medium text-[#12261D] bg-white border border-[#DCE7E0] hover:bg-[#EFF5F1] rounded-lg transition-colors inline-flex items-center gap-1.5 whitespace-nowrap"
+            disabled={downloadingPdf}
+            onClick={async () => {
+              setDownloadingPdf(true);
+              setError('');
+              try {
+                await downloadReportPdf(
+                  report,
+                  activeExplanation,
+                  language,
+                  baselineExplanations
+                );
+              } catch (err) {
+                setError(
+                  err instanceof Error
+                    ? err.message
+                    : 'Could not generate the PDF summary.'
+                );
+              } finally {
+                setDownloadingPdf(false);
+              }
+            }}
+            className="px-3.5 py-2 text-sm font-medium text-[#12261D] bg-white border border-[#DCE7E0] hover:bg-[#EFF5F1] rounded-lg transition-colors inline-flex items-center gap-1.5 whitespace-nowrap disabled:opacity-60"
           >
-            <Download className="w-4 h-4 text-[#0F6E48]" />
-            <span>{copy.downloadPdf}</span>
+            {downloadingPdf ? (
+              <Loader2 className="w-4 h-4 text-[#0F6E48] animate-spin" />
+            ) : (
+              <Download className="w-4 h-4 text-[#0F6E48]" />
+            )}
+            <span>{downloadingPdf ? 'Preparing PDF...' : copy.downloadPdf}</span>
           </button>
 
           <button
