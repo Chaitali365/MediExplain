@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-sans: "DM Sans", "Noto Sans Devanagari", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F7FAF8;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #EFF5F1;
+  --color-ink: #12261D;
+  --color-ink-muted: #4D6659;
+  --color-border-hairline: #DCE7E0;
+  --color-brand: #0F6E48;
+  --color-brand-hover: #0B5537;
+  --color-brand-soft: #E6F4EC;
+  --color-warn: #B45309;
+  --color-warn-soft: #FEF3C7;
+  --color-alert: #B91C1C;
+  --color-alert-soft: #FEE2E2;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Senior-friendly accessible reading mode */
+html.senior-mode {
+  font-size: 18px;
+}
+
+html.senior-mode button,
+html.senior-mode a,
+html.senior-mode input,
+html.senior-mode select,
+html.senior-mode textarea {
+  min-height: 46px;
+}
+
+html.senior-mode .senior-card {
+  padding: 1.75rem;
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #EFF5F1;
+}
+::-webkit-scrollbar-thumb {
+  background: #B8CEC0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #8FAEA0;
+}

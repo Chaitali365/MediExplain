@@ -1,0 +1,39 @@
+range_id,short_code,report_type,population,min_value,max_value,unit,notes,source_id
+RNG-01,Hb,CBC,Adult Male,13.5,17.5,g/dL,Lab ranges vary slightly by altitude and analyzer,SRC-007
+RNG-02,Hb,CBC,Adult Female,12.0,15.5,g/dL,Pregnancy ranges differ; consult clinician,SRC-007
+RNG-03,WBC,CBC,All Adults,4.0,11.0,x10^3/uL,Standard adult range,SRC-001
+RNG-04,RBC,CBC,Adult Male,4.5,5.9,x10^6/uL,Standard adult male range,SRC-001
+RNG-05,RBC,CBC,Adult Female,4.1,5.1,x10^6/uL,Standard adult female range,SRC-001
+RNG-06,PLT,CBC,All Adults,150,450,x10^3/uL,Standard adult platelet count,SRC-001
+RNG-07,HCT,CBC,Adult Male,41.0,53.0,%,Standard adult male hematocrit,SRC-001
+RNG-08,HCT,CBC,Adult Female,36.0,46.0,%,Standard adult female hematocrit,SRC-001
+RNG-09,MCV,CBC,All Adults,80.0,100.0,fL,Mean red blood cell volume,SRC-001
+RNG-10,ESR,CBC,All Adults,0,20,mm/hr,Tends to rise slightly with age,SRC-001
+RNG-11,ALT,LFT,All Adults,7,56,U/L,Also labeled SGPT on many reports,SRC-002
+RNG-12,AST,LFT,All Adults,10,40,U/L,Also labeled SGOT on many reports,SRC-002
+RNG-13,ALP,LFT,All Adults,44,147,U/L,Higher normally during adolescent growth,SRC-002
+RNG-14,TBIL,LFT,All Adults,0.1,1.2,mg/dL,Total serum bilirubin,SRC-002
+RNG-15,GGT,LFT,All Adults,9,48,U/L,Slightly wider upper limit in adult males,SRC-002
+RNG-16,ALB,LFT,All Adults,3.5,5.0,g/dL,Serum albumin,SRC-002
+RNG-17,Cr,KFT,Adult Male,0.7,1.3,mg/dL,Varies with muscle mass,SRC-003
+RNG-18,Cr,KFT,Adult Female,0.6,1.1,mg/dL,Varies with muscle mass,SRC-003
+RNG-19,BUN,KFT,All Adults,7,20,mg/dL,Urea divided by 2.14 equals BUN,SRC-003
+RNG-20,eGFR,KFT,All Adults,90,120,mL/min/1.73m2,Values 60-89 may be normal with age,SRC-003
+RNG-21,UA,KFT,Adult Male,3.5,7.2,mg/dL,Serum uric acid,SRC-003
+RNG-22,UA,KFT,Adult Female,2.6,6.0,mg/dL,Serum uric acid,SRC-003
+RNG-23,Na,KFT,All Adults,136,145,mEq/L,Serum sodium,SRC-003
+RNG-24,K,KFT,All Adults,3.5,5.1,mEq/L,Serum potassium,SRC-003
+RNG-25,TSH,Thyroid,All Adults,0.4,4.0,uIU/mL,Pregnancy targets are lower,SRC-004
+RNG-26,FT4,Thyroid,All Adults,0.8,1.8,ng/dL,Free thyroxine,SRC-004
+RNG-27,FT3,Thyroid,All Adults,2.3,4.2,pg/mL,Free triiodothyronine,SRC-004
+RNG-28,Anti-TPO,Thyroid,All Adults,0,34,IU/mL,Negative when below upper limit,SRC-004
+RNG-29,TC,Lipid Profile,All Adults,125,200,mg/dL,Desirable total cholesterol below 200,SRC-005
+RNG-30,LDL,Lipid Profile,All Adults,0,100,mg/dL,Optimal general target; individualized by doctor,SRC-005
+RNG-31,HDL,Lipid Profile,All Adults,40,80,mg/dL,Higher values are generally protective,SRC-005
+RNG-32,TG,Lipid Profile,All Adults,0,150,mg/dL,Fasting sample recommended,SRC-005
+RNG-33,VLDL,Lipid Profile,All Adults,5,30,mg/dL,Calculated fraction,SRC-005
+RNG-34,HbA1c,Diabetes,All Adults,4.0,5.6,%,5.7-6.4 elevated risk; individualized targets,SRC-006
+RNG-35,FBS,Diabetes,All Adults,70,99,mg/dL,8-12 hour fasting glucose,SRC-006
+RNG-36,PPBS,Diabetes,All Adults,70,139,mg/dL,2 hours after starting meal,SRC-006
+RNG-37,RBS,Diabetes,All Adults,70,140,mg/dL,Non-fasting snapshot,SRC-006
+RNG-38,INS,Diabetes,All Adults,2.6,24.9,uIU/mL,Fasting serum insulin,SRC-006

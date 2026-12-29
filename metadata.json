@@ -1,0 +1,6 @@
+{
+  "name": "MediExplain AI",
+  "description": "AI-powered medical report interpreter that translates complex lab reports into simple English, Hindi, and Marathi explanations with grounded medical references, trend charts, voice playback, and downloadable PDF summaries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

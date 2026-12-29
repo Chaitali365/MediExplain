@@ -1,0 +1,10 @@
+report_id,report_title,report_type,report_date,lab_name,patient_age,patient_sex,fasting_status,is_sample
+RPT-CBC-01,Annual Complete Blood Count,CBC,2026-04-12,Sahyadri Diagnostics,58,Male,Non-fasting,true
+RPT-CBC-02,Follow-up Complete Blood Count,CBC,2026-10-18,Sahyadri Diagnostics,58,Male,Non-fasting,true
+RPT-LIP-01,Baseline Lipid Profile,Lipid Profile,2026-03-08,GreenValley Pathology,58,Male,Fasting (10 hrs),true
+RPT-LIP-02,Follow-up Lipid Profile,Lipid Profile,2026-09-22,GreenValley Pathology,58,Male,Fasting (12 hrs),true
+RPT-DIA-01,Routine Diabetes Panel,Diabetes,2026-05-14,CareWell Labs,58,Male,Fasting (10 hrs),true
+RPT-DIA-02,Quarterly Diabetes Check,Diabetes,2026-11-19,CareWell Labs,58,Male,Fasting (11 hrs),true
+RPT-THY-01,Thyroid Wellness Screening,Thyroid,2026-08-05,Sahyadri Diagnostics,58,Male,Fasting (9 hrs),true
+RPT-LFT-01,Comprehensive Liver Panel,LFT,2026-07-20,CareWell Labs,58,Male,Fasting (10 hrs),true
+RPT-KFT-01,Renal Function Screening,KFT,2026-06-15,GreenValley Pathology,58,Male,Non-fasting,true

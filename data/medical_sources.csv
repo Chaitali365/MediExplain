@@ -1,0 +1,10 @@
+source_id,organization,title,url,category,last_verified
+SRC-001,MedlinePlus (U.S. National Library of Medicine),Complete Blood Count (CBC) Lab Tests,https://medlineplus.gov/lab-tests/complete-blood-count-cbc/,CBC,2025-11
+SRC-002,MedlinePlus (U.S. National Library of Medicine),Comprehensive Metabolic Panel & Liver Function Tests,https://medlineplus.gov/lab-tests/liver-function-tests/,LFT,2025-10
+SRC-003,National Institute of Diabetes and Digestive and Kidney Diseases (NIDDK),Kidney Disease & Renal Function Tests,https://www.niddk.nih.gov/health-information/kidney-disease/chronic-kidney-disease-ckd/tests-diagnosis,KFT,2025-09
+SRC-004,American Thyroid Association (ATA),Thyroid Function Tests Guide,https://www.thyroid.org/thyroid-function-tests/,Thyroid,2025-11
+SRC-005,American Heart Association (AHA),Cholesterol & Lipid Panel Overview,https://www.heart.org/en/health-topics/cholesterol,Lipid Profile,2025-12
+SRC-006,American Diabetes Association (ADA),Understanding A1C & Blood Glucose Targets,https://diabetes.org/about-diabetes/a1c,Diabetes,2025-12
+SRC-007,World Health Organization (WHO),Haemoglobin Concentrations for Diagnosis of Anaemia,https://www.who.int/health-topics/anaemia,CBC,2025-08
+SRC-008,Indian Council of Medical Research (ICMR),Standard Treatment Workflows & Laboratory Reference Values,https://www.icmr.gov.in/,General,2025-10
+SRC-009,Mayo Clinic,Medical Tests & Reference Range Guidance,https://www.mayoclinic.org/tests-procedures,General,2025-11
